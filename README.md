@@ -1,2 +1,0 @@
-# misyi
-perusahaan 
