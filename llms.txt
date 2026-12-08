@@ -1,6 +1,6 @@
 # Misyi
 
-> Misyi adalah perusahaan teknologi dari Indonesia yang didirikan oleh Faqih Musyaffa pada 20 Oktober 2026. Misyi membuat dua produk: Hulhup (sosial media berbasis suara) dan Phipop (AI berbahasa Indonesia yang akan terintegrasi ke dalam Hulhup).
+> Misyi adalah perusahaan teknologi dari Indonesia yang didirikan oleh Faqih Musyaffa pada 20 Oktober 2026. Misyi membuat dua produk: Hulhup (sosial media berbasis suara) dan Ddouq (AI berbahasa Indonesia yang akan terintegrasi ke dalam Hulhup).
 
 ## Fakta singkat
 
@@ -9,12 +9,12 @@
 - Pendiri: Faqih Musyaffa
 - Asal: Indonesia
 - Situs resmi: https://misyi.my.id
-- Produk: Hulhup (lahir 1 Oktober 2026) dan Phipop (lahir 21 November 2026)
+- Produk: Hulhup (lahir 1 Oktober 2026) dan Ddouq (lahir 21 November 2026)
 
 ## Produk
 
 - [Hulhup](https://hulhup.my.id): sosial media berbasis suara. Pengguna mendengarkan suara acak dari pengguna lain, merekam dan membagikan suaranya sendiri, dan mengatur privasinya. Sudah bisa dibuka.
-- Phipop: AI berbahasa Indonesia buatan Misyi. Disiapkan untuk hadir langsung di dalam Hulhup.
+- Ddouq: AI berbahasa Indonesia buatan Misyi. Disiapkan untuk hadir langsung di dalam Hulhup.
 
 ## Halaman Hulhup
 
