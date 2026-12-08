@@ -1,4 +1,5 @@
 # Misyi - https://misyi.my.id
+# Hulhup - https://hulhup.my.id
 # Semua crawler (mesin pencari dan AI) boleh mengakses seluruh situs.
 
 User-agent: *
